@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QueueLess</title><link rel="stylesheet" href="/queue.css"><script src="/queue.js" defer></script></head>
+<body><header><span class="mark" aria-hidden="true">Q</span> QueueLess</header>
+<main><p id="feedback" role="status" aria-live="polite">Loading queue…</p>
+<section id="join" hidden><div class="strip"><span class="venue"></span><span id="availability"></span></div>
+<div class="paper"><h1>Join the queue</h1><p class="intro">Get a numbered ticket and check your place in line.</p>
+<form><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required maxlength="80">
+<label for="phone">Phone number <small>optional</small></label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="24">
+<button id="get">Get token <span aria-hidden="true">→</span></button></form></div></section>
+<section id="ticket" hidden><div class="strip"><span class="venue"></span><span id="status"></span></div><div class="paper">
+<h1>Your ticket</h1><strong id="number"></strong><p id="date"></p>
+<dl><div><dt>Now serving</dt><dd id="serving"></dd></div><div><dt>People ahead</dt><dd id="ahead"></dd></div></dl>
+<p>Keep this private link to check your ticket again.</p><button id="refresh">Refresh ticket</button>
+<button id="leave" class="quiet">Leave queue</button><a id="rejoin" hidden>Back to queue</a>
+</div></section>
+<dialog><h2>Leave this queue?</h2><p>You’ll give up your place in line.</p><button id="stay">Keep my place</button><button class="quiet" id="confirm">Leave queue</button></dialog>
+</main></body></html>

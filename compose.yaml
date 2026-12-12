@@ -1,0 +1,19 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: queueless
+      POSTGRES_PASSWORD: ${QUEUELESS_ADMIN_PASSWORD:?Set the database administrator password}
+      QUEUELESS_DB_PASSWORD: ${QUEUELESS_DB_PASSWORD:?Set the application database password}
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+    ports:
+      - "127.0.0.1:5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "PGPASSWORD=$$QUEUELESS_DB_PASSWORD psql -h 127.0.0.1 -U queueless -d queueless -Atqc 'SELECT 1'"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+volumes:
+  postgres-data:

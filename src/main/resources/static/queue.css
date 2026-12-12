@@ -1,0 +1,12 @@
+:root{font-family:"DM Sans",system-ui,sans-serif;color:#193d35;background:#f6f5ed;font-size:16px}
+*{box-sizing:border-box}body{margin:0}header{height:76px;border-bottom:1px solid #cdd3c5;display:flex;align-items:center;gap:.6rem;padding:0 clamp(20px,6vw,100px);font-size:23px;font-weight:750;letter-spacing:-1px}
+.mark{display:grid;place-items:center;background:#184c3d;color:#d6f78b;width:34px;height:34px;border-radius:10px;font-family:Georgia,serif}
+main{margin:clamp(30px,8vh,90px) auto;width:min(93%,480px)}section,dialog{background:#fffef9;border:1px solid #bec7b8;border-radius:14px;box-shadow:0 6px 0 #e4e7da}
+.strip{display:flex;justify-content:space-between;align-items:center;gap:1rem;color:#224537;background:#d9efac;border-bottom:1px dashed #91ac85;border-radius:13px 13px 0 0;padding:18px 26px;font-weight:650}
+.strip span:last-child{font-size:.85rem}.paper{padding:clamp(22px,5vw,36px)}h1,h2{font-family:"Instrument Serif",Georgia,serif;font-weight:500;margin:0;letter-spacing:-.045em}h1{font-size:clamp(38px,8vw,52px);line-height:1.05}h2{font-size:34px}
+p{line-height:1.55;color:#526458}.intro{margin:.65rem 0 1.8rem}label{display:block;font-weight:630;margin:1rem 0 .4rem}small{font-weight:400;color:#56665b}
+input,button{font:inherit;width:100%;border-radius:7px;min-height:47px}input{border:1px solid #98a699;background:#fff;padding:10px 13px;color:inherit}
+button{border:0;background:#174f40;color:white;font-weight:600;cursor:pointer;margin-top:.8rem}button span{margin-left:.6rem}form button{margin-top:1.6rem}
+button:hover{background:#23624f}button:disabled{opacity:.6;cursor:wait}:focus-visible{outline:3px solid #ad681a;outline-offset:3px}.quiet{color:#254b3a;background:transparent;border:1px solid #afbbac}.quiet:hover{background:#edf2e5}
+#number{display:block;font-family:Georgia,serif;font-size:84px;letter-spacing:-.07em}dl{display:flex;border-block:1px dashed #b2bcae;padding:1rem 0;gap:2.2rem}dd{margin:.3rem 0 0;font-size:25px}dt{font-size:.88rem}a{color:inherit;display:block;margin-top:1rem}
+dialog{color:inherit;width:min(92%,370px);padding:24px}dialog::backdrop{background:#153c3266}[hidden],#feedback:empty{display:none}
