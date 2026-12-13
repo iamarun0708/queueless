@@ -45,3 +45,4 @@ Set `QUEUELESS_ZONE` to the service location’s IANA time zone before opening t
 ## Tests
 
 `mvn test` exercises the queue service, 20 concurrent joins, daily numbering, cancellation, validation, PostgreSQL persistence across application restarts, migration constraints, and HTTP security through Spring MVC’s test dispatcher. Testcontainers starts isolated pgvector PostgreSQL databases, provisions the application role, and applies the same Flyway migrations used by the demo. Tests require Docker access and manage their own credentials.
+# queueless
