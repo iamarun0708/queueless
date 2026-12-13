@@ -1,4 +1,33 @@
+# Maven and Java build output
 target/
-data/
+*.class
+hs_err_pid*.log
+*.hprof
+
+# Local configuration and credentials
 .env
+.env.*
+!.env.example
+!.env.sample
+/application-local.properties
+/src/main/resources/application-local.properties
+.pgpass
+
+# Local database files, backups, and logs
+data/
+/pgdata/
+/backups/
+*.dump
+*.mv.db
+*.trace.db
 *.log
+
+# Editor and operating system files
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+.DS_Store
+Thumbs.db
